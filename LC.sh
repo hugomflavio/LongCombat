@@ -1,0 +1,8 @@
+#!/bin/sh
+
+GAMEID=LC00
+GAMENAME=LC00
+GAMEDIR=$HOME/server/LC00
+PORT=5083
+
+. ../rc.subr.fc21

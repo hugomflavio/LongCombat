@@ -1,0 +1,24 @@
+[info]
+options = "+Freeciv-2.6-modpack"
+baseURL = "https://raw.githubusercontent.com/hugomflavio/LongCombat"
+name = "Longturn Combat-oriented Ruleset"
+type = "Ruleset"
+version = "1.0-d8b4bc6"
+
+[files]
+list =
+{ "src", "dest"
+  "LC_local.serv", "LC.serv"
+  "data/LC/buildings.ruleset", "LC/buildings.ruleset"
+  "data/LC/cities.ruleset", "LC/cities.ruleset"
+  "data/LC/effects.ruleset", "LC/effects.ruleset"
+  "data/LC/game.ruleset", "LC/game.ruleset"
+  "data/LC/governments.ruleset", "LC/governments.ruleset"
+  "data/LC/nations.ruleset", "LC/nations.ruleset"
+  "data/LC/script.lua", "LC/script.lua"
+  "data/LC/styles.ruleset", "LC/styles.ruleset"
+  "data/LC/techs.ruleset", "LC/techs.ruleset"
+  "data/LC/terrain.ruleset", "LC/terrain.ruleset"
+  "data/LC/units.ruleset", "LC/units.ruleset"
+}
+

@@ -3092,27 +3092,27 @@ TIP:  You may be involved in a situation where you've invaded an\
 name          = _("Spy")
 class         = "Small Land"
 tech_req      = "Pictography"
-obsolete_by   = "Operative"
+obsolete_by   = "None"
 graphic       = "u.spy"
 graphic_alt   = "-"
 sound_move    = "m_spy"
 sound_move_alt = "m_generic"
 sound_fight   = "f_spy"
 sound_fight_alt = "f_generic"
-build_cost    = 50
+build_cost    = 15
 pop_cost      = 0
 attack        = 0
 defense       = 0
 hitpoints     = 100
 firepower     = 1
-move_rate     = 6
+move_rate     = 4
 vision_radius_sq = 18
 transport_cap = 0
 fuel          = 0
 uk_happy      = 0
-uk_shield     = 1
+uk_shield     = 2
 uk_food       = 0
-uk_gold       = 1
+uk_gold       = 2
 flags         = "Diplomat", "NonMil", "HasNoZOC", "Spy"
 veteran_names =
 ; /* TRANS: Spy veteran level */
@@ -3212,20 +3212,20 @@ sound_move    = "m_spy"
 sound_move_alt = "m_generic"
 sound_fight   = "f_spy"
 sound_fight_alt = "f_generic"
-build_cost    = 120
+build_cost    = 50.
 pop_cost      = 0
 attack        = 0
 defense       = 0
 hitpoints     = 100
 firepower     = 1
-move_rate     = 3
+move_rate     = 4
 vision_radius_sq = 18
 transport_cap = 0
 fuel          = 0
 uk_happy      = 0
-uk_shield     = 1
+uk_shield     = 4
 uk_food       = 0
-uk_gold       = 1
+uk_gold       = 4
 vision_layer  = "Stealth"
 flags         = "Diplomat", "NonMil", "HasNoZOC", "Spy", "IgTer", "RealSpy"
 veteran_names =
@@ -3241,7 +3241,7 @@ veteran_base_raise_chance = 80, 50, 33, 0
 veteran_work_raise_chance = 0, 0, 0, 0
 roles         = "DiplomatStartUnit"
 helptext      = _("\
-Operatives are more skilled in the arts of espionage than their Spy predecessor.\
+Operatives are more skilled in the arts of espionage than Spies.\
 "), _("\
 Operatives will be able to use many means for transportation and \
 will ignore terrain when moving. \

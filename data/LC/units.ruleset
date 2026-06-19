@@ -1160,7 +1160,7 @@ uk_gold       = 1
 embarks       = "Helicopter"
 disembarks    = "Helicopter"
 vision_layer  = "Stealth"
-flags         = "IgTer", "IgZOC", "Capturer", "NoHome", "AddToCity"
+flags         = "IgTer", "Capturer", "NoHome", "AddToCity"
 roles         = "DefendGood", "DefendGoodStartUnit", "Partisan", "BarbarianTech"
 helptext      = _("\
 Partisans are guerilla fighters who are experts\
@@ -3113,7 +3113,7 @@ uk_happy      = 0
 uk_shield     = 1
 uk_food       = 0
 uk_gold       = 1
-flags         = "Diplomat" ,"IgZOC", "NonMil", "HasNoZOC", "Spy"
+flags         = "Diplomat", "NonMil", "HasNoZOC", "Spy"
 veteran_names =
 ; /* TRANS: Spy veteran level */
   _("?spy_level:informant"),
@@ -3227,7 +3227,7 @@ uk_shield     = 1
 uk_food       = 0
 uk_gold       = 1
 vision_layer  = "Stealth"
-flags         = "Diplomat", "IgZOC", "NonMil", "HasNoZOC", "Spy", "IgTer", "RealSpy"
+flags         = "Diplomat", "NonMil", "HasNoZOC", "Spy", "IgTer", "RealSpy"
 veteran_names =
 ; /* TRANS: Spy veteran level */
   _("?spy_level:informant"),
@@ -3360,7 +3360,7 @@ uk_happy      = 0
 uk_shield     = 1
 uk_food       = 0
 uk_gold       = 1
-flags         = "IgTer", "IgZOC", "NonMil", "HasNoZOC", "Cant_Fortify"
+flags         = "IgTer", "NonMil", "HasNoZOC", "Cant_Fortify"
 roles         = "Explorer", "ExplorerStartUnit"
 helptext      = _("\
 Explorers are brave individuals that are very useful for\
@@ -3407,7 +3407,7 @@ uk_happy      = 0
 uk_shield     = 0
 uk_food       = 0
 uk_gold       = 0
-flags         = "IgZOC", "NonMil", "NoBuild", "NoHome", "SuperSpy", 
+flags         = "NonMil", "NoBuild", "NoHome", "SuperSpy", 
                 "EvacuateFirst", "Unbribable", "GameLoss", "Unique"
 ; No veteran levels (level name is never displayed)
 veteran_names = _("green")
@@ -3447,7 +3447,7 @@ uk_happy      = 0
 uk_shield     = 0
 uk_food       = 0
 uk_gold       = 0
-flags         = "IgZOC", "NonMil", "Unbribable",
+flags         = "NonMil", "Unbribable",
                 "EvacuateFirst", "SuperSpy", "NoHome", "NoBuild"
 ; No veteran levels (level name is never displayed)
 veteran_names = _("green")

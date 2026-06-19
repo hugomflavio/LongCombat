@@ -552,34 +552,22 @@ quiet_actions = "Transport Disembark 2", "Conquer City 2"
 ;
 ; */ <-- avoid gettext warnings
 
-[actionenabler_sabotage_city]
-action = "Sabotage City"
-actor_reqs    =
-    { "type",         "name",          "range", "present"
-      "UnitFlag",     "RealDiplomat",  "Local", TRUE
-      "DiplRel",      "War",           "Local", TRUE
-      "UnitState",    "OnLivableTile", "Local", TRUE
-      "MinMoveFrags", "1",             "Local", TRUE
-      "UnitFlag",     "RealSpy",       "Local", FALSE
-      "UnitFlag",     "Spy",           "Local", FALSE
-    }
-
 [actionenabler_sabotage_city_spy]
-action = "Sabotage City Escape"
+action = "Sabotage City (random)"
 actor_reqs    =
     { "type",         "name",          "range"
-      "UnitFlag",     "RealSpy",       "Local"
+      "UnitFlag",     "Spy",           "Local"
       "DiplRel",      "War",           "Local"
       "UnitState",    "OnLivableTile", "Local"
       "MinMoveFrags", "1",             "Local"
     }
 
 [actionenabler_sabotage_city_target]
-action = "Targeted Sabotage City Escape"
+action = "Sabotage City (targetted)"
 actor_reqs    =
     { "type",         "name",          "range"
       "DiplRel",      "War",           "Local"
-      "UnitFlag",     "RealSpy",       "Local"
+      "UnitFlag",     "Spy",           "Local"
       "UnitState",    "OnLivableTile", "Local"
       "MinMoveFrags", "1",             "Local"
     }
@@ -589,98 +577,28 @@ action = "Sabotage City Production Escape"
 actor_reqs    =
     { "type",         "name",          "range"
       "DiplRel",      "War",           "Local"
-      "UnitFlag",     "RealSpy",       "Local"
+      "UnitFlag",     "Spy",           "Local"
       "UnitState",    "OnLivableTile", "Local"
       "MinMoveFrags", "1",             "Local"
-    }
-
-[actionenabler_establish_embassy]
-action       = "Establish Embassy Stay"
-actor_reqs    =
-    { "type",         "name",             "range", "present"
-      "UnitFlag",     "RealDiplomat",     "Local", TRUE
-      "MinMoveFrags", "1",                "Local", TRUE
-      "UnitState",    "OnLivableTile",    "Local", TRUE
-      "DiplRel",      "Foreign",          "Local", TRUE
-      "DiplRel",      "Has real embassy", "Local", FALSE
-    }
-target_reqs  =
-    { "type",        "name",      "range", "present"
-      "NationGroup", "Barbarian", "Player", FALSE
-    }
-
-[actionenabler_establish_embassy_spy]
-action       = "Establish Embassy"
-actor_reqs    =
-    { "type",         "name",             "range", "present"
-      "UnitFlag",     "RealSpy",          "Local", TRUE
-      "MinMoveFrags", "1",                "Local", TRUE
-      "UnitState",    "OnLivableTile",    "Local", TRUE
-      "DiplRel",      "Foreign",          "Local", TRUE
-      "DiplRel",      "Has real embassy", "Local", FALSE
-    }
-target_reqs  =
-    { "type",        "name",      "range", "present"
-      "NationGroup", "Barbarian", "Player", FALSE
-    }
-
-[actionenabler_investigate_city]
-action       = "Investigate City Spend Unit"
-actor_reqs    =
-    { "type",   "name", "range", "present"
-      "UnitFlag", "RealDiplomat", "Local", TRUE
-      "MinMoveFrags", "1", "Local", TRUE
-      "UnitState",    "OnLivableTile",    "Local", TRUE
-      "DiplRel", "Foreign", "Local", TRUE
-      "UnitFlag", "RealSpy", "Local", FALSE
     }
 
 [actionenabler_investigate_city_spy]
 action       = "Investigate City"
 actor_reqs    =
-    { "type",   "name", "range"
-      "UnitFlag", "RealSpy", "Local"
-      "UnitState", "OnLivableTile", "Local"
-      "MinMoveFrags", "1", "Local"
-      "DiplRel", "Foreign", "Local"
-    }
-
-[actionenabler_steal_tech_random_scribe]
-action = "Steal Tech"
-actor_reqs    =
-    { "type",   "name", "range"
-      "UnitType", "Scribe", "Local"
-      "UnitState", "OnLivableTile", "Local"
-      "MinMoveFrags", "1", "Local"
-      "DiplRel",      "Foreign",       "Local"
-    }
-target_reqs  =
-    { "type",   "name", "range", "present"
-      "NationGroup", "Barbarian", "Player", FALSE
-    }
+    { "type",         "name",          "range", "present"
+      "UnitFlag",     "Spy",           "Local", TRUE
+      "MinMoveFrags", "1",             "Local", TRUE
+      "UnitState",    "OnLivableTile", "Local", TRUE
+      "DiplRel",      "Foreign",       "Local", TRUE
 
 [actionenabler_steal_tech_random]
 action = "Steal Tech"
 actor_reqs    =
-    { "type",   "name", "range"
-      "UnitType", "Scholar", "Local"
-      "UnitState", "OnLivableTile", "Local"
-      "MinMoveFrags", "1", "Local"
-      "DiplRel",      "Foreign",       "Local"
-    }
-target_reqs  =
-    { "type",   "name", "range", "present"
-      "NationGroup", "Barbarian", "Player", FALSE
-    }
-
-[actionenabler_steal_tech_random_inventor]
-action = "Steal Tech"
-actor_reqs    =
-    { "type",   "name", "range"
-      "UnitType", "Inventor", "Local"
-      "UnitState", "OnLivableTile", "Local"
-      "MinMoveFrags", "1", "Local"
-      "DiplRel",      "Foreign",       "Local"
+    { "type",         "name",          "range", "present"
+      "UnitFlag",     "RealSpy",       "Local", TRUE
+      "MinMoveFrags", "1",             "Local", TRUE
+      "UnitState",    "OnLivableTile", "Local", TRUE
+      "DiplRel",      "Foreign",       "Local", TRUE
     }
 target_reqs  =
     { "type",   "name", "range", "present"
@@ -688,13 +606,13 @@ target_reqs  =
     }
 
 [actionenabler_poison_city]
-action = "Poison City Escape"
+action = "Poison City"
 actor_reqs    =
-    { "type",   "name", "range"
-      "UnitFlag", "RealSpy", "Local"
-      "DiplRel", "War", "Local"
-      "UnitState", "OnLivableTile", "Local"
-      "MinMoveFrags", "1", "Local"
+    { "type",         "name",          "range"
+      "UnitFlag",     "Spy",           "Local"
+      "DiplRel",      "War",           "Local"
+      "UnitState",    "OnLivableTile", "Local"
+      "MinMoveFrags", "1",             "Local"
     }
 target_reqs    =
     { "type",   "name", "range"
@@ -702,31 +620,10 @@ target_reqs    =
     }
 
 [actionenabler_incite_city]
-action = "Incite City"
+action = "Incite City Revolt"
 actor_reqs    =
     { "type",         "name",          "range", "present"
-      "UnitFlag",     "RealDiplomat",  "Local", TRUE
-      "DiplRel",      "Alliance",      "Local", FALSE
-      "DiplRel",      "Team",          "Local", FALSE
-      "UnitState",    "OnLivableTile", "Local", TRUE
-      "MinMoveFrags", "1",             "Local", TRUE
-      "DiplRel",      "Foreign",       "Local", TRUE
-      "UnitFlag",     "Spy",           "Local", FALSE
-    }
-target_reqs  =
-    { "type",     "name",                  "range", "present"
-      "Gov",      "Federation",            "Player", FALSE
-      "Gov",      "Democracy",             "Player", FALSE
-      "Building", "Palace",                "City",   FALSE
-      "Building", "Second Palace",         "City",   FALSE
-      "Building", "Mausoleum of Mausolos", "Player", FALSE
-    }
-
-[actionenabler_incite_city_spy]
-action = "Incite City Escape"
-actor_reqs    =
-    { "type",         "name",          "range", "present"
-      "UnitFlag",     "RealSpy",       "Local", TRUE
+      "UnitFlag",     "Spy",           "Local", TRUE
       "DiplRel",      "Alliance",      "Local", FALSE
       "DiplRel",      "Team",          "Local", FALSE
       "UnitState",    "OnLivableTile", "Local", TRUE
@@ -745,37 +642,37 @@ target_reqs  =
 [actionenabler_bribe_unit]
 action = "Bribe Unit"
 actor_reqs    =
-    { "type",   "name", "range", "present"
-      "UnitFlag", "RealDiplomat", "Local", TRUE
-      "DiplRel", "Alliance", "Local", FALSE
-      "DiplRel", "Team", "Local", FALSE
-      "UnitState", "OnLivableTile", "Local", TRUE
-      "MinMoveFrags", "1", "Local", TRUE
-      "DiplRel", "Foreign", "Local", TRUE
+    { "type",         "name",          "range", "present"
+      "UnitFlag",     "Spy",           "Local", TRUE
+      "DiplRel",      "Alliance",      "Local", FALSE
+      "DiplRel",      "Team",          "Local", FALSE
+      "UnitState",    "OnLivableTile", "Local", TRUE
+      "MinMoveFrags", "1",             "Local", TRUE
+      "DiplRel",      "Foreign",       "Local", TRUE
     }
 target_reqs    =
-    { "type",   "name", "range", "present"
-      "UnitFlag", "Unbribable", "Local", FALSE
-      "CityTile", "Center", "Local", FALSE
-      "Gov", "Republic", "Player", FALSE
-      "Gov", "Democracy", "Player", FALSE
-      "MaxUnitsOnTile", "1", "Local", TRUE
+    { "type",           "name",       "range",  "present"
+      "UnitFlag",       "Unbribable", "Local",  FALSE
+      "CityTile",       "Center",     "Local",  FALSE
+      "Gov",            "Republic",   "Player", FALSE
+      "Gov",            "Democracy",  "Player", FALSE
+      "MaxUnitsOnTile", "1",          "Local",  TRUE
     }
 
 [actionenabler_sabotage_unit]
 action = "Sabotage Unit Escape"
 actor_reqs    =
-    { "type",   "name", "range"
-      "UnitFlag", "RealSpy", "Local"
-      "DiplRel", "War", "Local"
-      "UnitState", "OnLivableTile", "Local"
-      "MinMoveFrags", "1", "Local"
+    { "type",         "name",          "range"
+      "UnitFlag",     "Spy",           "Local"
+      "DiplRel",      "War",           "Local"
+      "UnitState",    "OnLivableTile", "Local"
+      "MinMoveFrags", "1",             "Local"
     }
 target_reqs    =
-    { "type",   "name", "range", "present"
-      "CityTile", "Center", "Local", FALSE
-      "MinHitPoints", "2", "Local", TRUE
-      "MaxUnitsOnTile", "1", "Local", TRUE
+    { "type",           "name",   "range", "present"
+      "CityTile",       "Center", "Local", FALSE
+      "MinHitPoints",   "2",      "Local", TRUE
+      "MaxUnitsOnTile", "1",      "Local", TRUE
     }
 
 [actionenabler_traderoute]
